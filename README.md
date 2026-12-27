@@ -5,6 +5,8 @@
 
 我是**啊砖**，主要做游戏模组，也为模组作者和赛事组织者开发工具。　[English](README.en.md)
 
+![Lua、C#、PowerShell、Unity](assets/stack.svg) ![REPENTOGON、BepInEx、MelonLoader](assets/loaders.svg)
+
 ## 游戏模组
 
 **[未生 · neverbrith](https://github.com/BrickAZ/neverbrith)**　[安装说明](https://github.com/BrickAZ/neverbrith/blob/main/README.zh-CN.md)<br>
@@ -20,6 +22,10 @@
 
 **[Isaac Repentance Skills](https://github.com/BrickAZ/isaac-repentance-skills)**　[中文指南](https://github.com/BrickAZ/isaac-repentance-skills/blob/main/README.zh-CN.md)<br>
 面向《以撒的结合：忏悔》模组开发的 Codex 技能集，涵盖道具机制、Lua 回调、资源校验与兼容性检查。
+
+| [杯赛裁判台示例](https://github.com/BrickAZ/Annihilated-Mods/blob/main/CupMod/REFEREE.md) | [离线美术资源库](https://github.com/BrickAZ/rogue-prince-tools#两个工具能做什么) |
+| :---: | :---: |
+| ![杯赛裁判台加载示例成绩后的核验结果和排名](assets/cup-zh.png) | ![波斯王子 Rogue 离线图库的分类、筛选与缩略图](assets/library-zh.jpg) |
 
 ## 聊天表情
 

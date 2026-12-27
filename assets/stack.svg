@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="26" viewBox="0 0 288 26" role="img">
+  <title>Lua · C# · PowerShell · Unity</title>
+  <g transform="translate(0 0)">
+    <rect x=".5" y=".5" width="55" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#81bdff" color="#81bdff" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><circle cx="7" cy="9" r="6" fill="currentColor" stroke="none"/><circle cx="9.3" cy="6.8" r="1.9" fill="#19283f" stroke="none"/><circle cx="14" cy="2" r="1.7" fill="currentColor" stroke="none"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">Lua</text>
+  </g>
+  <g transform="translate(61 0)">
+    <rect x=".5" y=".5" width="50" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#c5a5ff" color="#c5a5ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="M8 1 14.3 4.5V11.5L8 15 1.7 11.5V4.5Z"/><path d="M9.8 5.7a3 3 0 1 0 0 4.6" stroke-width="2"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">C#</text>
+  </g>
+  <g transform="translate(117 0)">
+    <rect x=".5" y=".5" width="100" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#87d4ff" color="#87d4ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="M3 2H15L12.7 14H.7Z"/><path d="m5.5 5.2 3 2.8-4 2.8M8.8 10.8h1.7"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">PowerShell</text>
+  </g>
+  <g transform="translate(223 0)">
+    <rect x=".5" y=".5" width="64" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#e8edf5" color="#e8edf5" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="m8 1 6.4 3.5v7L8 15l-6.4-3.5v-7zM1.6 4.5 8 8l6.4-3.5M8 8v7"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">Unity</text>
+  </g>
+</svg>

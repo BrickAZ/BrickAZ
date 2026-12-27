@@ -3,7 +3,9 @@
   <img src="assets/brickaz.svg" alt="BrickAZ" width="100%">
 </picture>
 
-I'm **Brick**. I build game mods and tools for modders and tournament organizers.　[简体中文](README.md)
+I'm **BrickAZ**. I build game mods and tools for modders and tournament organizers.　[简体中文](README.md)
+
+![Lua, C#, PowerShell and Unity](assets/stack.svg) ![REPENTOGON, BepInEx and MelonLoader](assets/loaders.svg)
 
 ## Game mods
 
@@ -20,6 +22,10 @@ Two tools for *The Rogue Prince of Persia*. An in-game debug menu runs on BepInE
 
 **[Isaac Repentance Skills](https://github.com/BrickAZ/isaac-repentance-skills)**　[Quick start](https://github.com/BrickAZ/isaac-repentance-skills#quick-start)<br>
 Codex skills for modding *The Binding of Isaac: Repentance*. They cover Lua callbacks, item mechanics, XML validation, asset references and compatibility checks.
+
+| [Cup referee demo](https://github.com/BrickAZ/Annihilated-Mods#the-cup-and-referee-tool) | [Offline art gallery](https://github.com/BrickAZ/rogue-prince-tools/blob/main/README.en.md#what-the-tools-do) |
+| :---: | :---: |
+| ![Cup Referee Desk showing a verified sample result and ranking](assets/cup-en.png) | ![Rogue Prince Tools offline gallery with filters and asset thumbnails](assets/library-en.jpg) |
 
 ## Chat emotes
 

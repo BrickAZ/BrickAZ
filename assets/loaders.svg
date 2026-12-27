@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="26" viewBox="0 0 322 26" role="img">
+  <title>REPENTOGON · BepInEx · MelonLoader</title>
+  <g transform="translate(0 0)">
+    <rect x=".5" y=".5" width="119" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#ffd479" color="#ffd479" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><rect x="1.5" y="1.5" width="13" height="13" rx="3"/><path d="M5 5h.01M8 8h.01M11 11h.01M5 11h.01M11 5h.01" stroke-width="2.4"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">REPENTOGON</text>
+  </g>
+  <g transform="translate(125 0)">
+    <rect x=".5" y=".5" width="79" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#79e1c4" color="#79e1c4" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="M5 1v4M11 1v4M3 5h10v2a5 5 0 0 1-10 0ZM8 12v3"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">BepInEx</text>
+  </g>
+  <g transform="translate(210 0)">
+    <rect x=".5" y=".5" width="111" height="25" rx="6" fill="#19283f" stroke="#394a63"/>
+    <g transform="translate(7 5)" fill="none" stroke="#ff9da7" color="#ff9da7" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="M1 4h14A7 7 0 0 1 1 4Z" fill="currentColor" stroke="none"/><path d="M1 7a7.1 7.1 0 0 0 14 0" stroke="#79e1c4"/><path d="M5 6.3v.4M8 7.2v.6M11 6.3v.4" stroke="#19283f"/></g>
+    <text x="28" y="17.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="12" fill="#f3f7ff">MelonLoader</text>
+  </g>
+</svg>
